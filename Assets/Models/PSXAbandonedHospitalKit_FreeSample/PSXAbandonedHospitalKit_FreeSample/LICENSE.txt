@@ -1,0 +1,25 @@
+PSX Abandoned Hospital Kit - Licence
+(c) 2026 DhanVarsha Consultant Ltd, trading as G@mingAssets
+
+By downloading or buying this pack you get a worldwide, non-exclusive, perpetual
+licence to use the assets, under these terms.
+
+YOU MAY
+- Use the assets in any number of personal or commercial games, apps, prototypes,
+  game jams, videos, streams and promotional material.
+- Modify, recolour, combine, scale and adapt the assets for your projects.
+- Ship the assets inside your compiled game or project files.
+
+YOU MAY NOT
+- Resell, redistribute, share or sublicense the assets on their own or in any
+  asset pack, template, kit or library, modified or not.
+- Claim the assets as your own original work.
+- Use the assets, or any part of them, to train, fine-tune or evaluate AI or
+  machine-learning models, or include them in such datasets.
+
+Credit ("Assets by G@mingAssets") is appreciated but not required.
+
+The assets are provided "as is", without warranty of any kind. The publisher is
+not liable for any claim or damage arising from their use.
+
+Free sample: the same terms apply to the free sample.

@@ -1,0 +1,280 @@
+{
+ "pack": "PSX Abandoned Hospital Kit - Free Sample",
+ "version": "1.0",
+ "units": "metres",
+ "pieces": [
+  {
+   "name": "wall_dado",
+   "category": "Walls",
+   "description": "Tiled dado / green paint wall, 2 x 3 m",
+   "triangles": 32,
+   "size_m": {
+    "x": 2.0,
+    "y_depth": 0.24,
+    "z_height": 3.0
+   },
+   "files": {
+    "GLB": "Models/GLB/Walls/wall_dado.glb",
+    "FBX": "Models/FBX/Walls/wall_dado.fbx",
+    "OBJ": "Models/OBJ/Walls/wall_dado.obj"
+   },
+   "textures": [
+    "metal_steel",
+    "paint_green",
+    "tile_white"
+   ]
+  },
+  {
+   "name": "wall_dado_door",
+   "category": "Walls",
+   "description": "Tiled dado / green paint wall with a 1 x 2.1 m door opening (door pivot at x=0.5)",
+   "triangles": 108,
+   "size_m": {
+    "x": 2.0,
+    "y_depth": 0.24,
+    "z_height": 3.0
+   },
+   "files": {
+    "GLB": "Models/GLB/Walls/wall_dado_door.glb",
+    "FBX": "Models/FBX/Walls/wall_dado_door.fbx",
+    "OBJ": "Models/OBJ/Walls/wall_dado_door.obj"
+   },
+   "textures": [
+    "metal_steel",
+    "paint_green",
+    "tile_white"
+   ]
+  },
+  {
+   "name": "corner_dado",
+   "category": "Walls",
+   "description": "Tiled dado / green paint corner post, 0.2 x 0.2 x 3 m, centred on a grid point",
+   "triangles": 22,
+   "size_m": {
+    "x": 0.2,
+    "y_depth": 0.2,
+    "z_height": 3.0
+   },
+   "files": {
+    "GLB": "Models/GLB/Walls/corner_dado.glb",
+    "FBX": "Models/FBX/Walls/corner_dado.fbx",
+    "OBJ": "Models/OBJ/Walls/corner_dado.obj"
+   },
+   "textures": [
+    "paint_green",
+    "tile_white"
+   ]
+  },
+  {
+   "name": "wall_dado_window",
+   "category": "Walls",
+   "description": "Tiled dado / green paint wall with an observation window (dark glass)",
+   "triangles": 140,
+   "size_m": {
+    "x": 2.0,
+    "y_depth": 0.28,
+    "z_height": 3.0
+   },
+   "files": {
+    "GLB": "Models/GLB/Walls/wall_dado_window.glb",
+    "FBX": "Models/FBX/Walls/wall_dado_window.fbx",
+    "OBJ": "Models/OBJ/Walls/wall_dado_window.obj"
+   },
+   "textures": [
+    "glass_dark",
+    "metal_steel",
+    "paint_green",
+    "tile_white"
+   ]
+  },
+  {
+   "name": "floor_lino",
+   "category": "Floors",
+   "description": "Scuffed green linoleum floor, 2 x 2 m, top at z=0",
+   "triangles": 10,
+   "size_m": {
+    "x": 2.0,
+    "y_depth": 2.0,
+    "z_height": 0.1
+   },
+   "files": {
+    "GLB": "Models/GLB/Floors/floor_lino.glb",
+    "FBX": "Models/FBX/Floors/floor_lino.fbx",
+    "OBJ": "Models/OBJ/Floors/floor_lino.obj"
+   },
+   "textures": [
+    "concrete_hosp",
+    "lino_green"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "category": "Ceilings",
+   "description": "Drop ceiling with a fluorescent panel (emissive), 2 x 2 m",
+   "triangles": 12,
+   "size_m": {
+    "x": 2.0,
+    "y_depth": 2.0,
+    "z_height": 0.06
+   },
+   "files": {
+    "GLB": "Models/GLB/Ceilings/ceiling_light.glb",
+    "FBX": "Models/FBX/Ceilings/ceiling_light.fbx",
+    "OBJ": "Models/OBJ/Ceilings/ceiling_light.obj"
+   },
+   "textures": [
+    "ceiling_tiles",
+    "light_fluoro",
+    "metal_white"
+   ]
+  },
+  {
+   "name": "door_ward",
+   "category": "Doors",
+   "description": "Ward room door with a wired window and room number (1 x 2.1 m, hinge at x=0)",
+   "triangles": 36,
+   "size_m": {
+    "x": 0.96,
+    "y_depth": 0.14,
+    "z_height": 2.08
+   },
+   "files": {
+    "GLB": "Models/GLB/Doors/door_ward.glb",
+    "FBX": "Models/FBX/Doors/door_ward.fbx",
+    "OBJ": "Models/OBJ/Doors/door_ward.obj"
+   },
+   "textures": [
+    "chrome",
+    "door_ward",
+    "metal_steel"
+   ]
+  },
+  {
+   "name": "hospital_bed",
+   "category": "Props Ward",
+   "description": "Hospital bed with stained sheet and pillow, rails, 2.1 x 1.0 m",
+   "triangles": 212,
+   "size_m": {
+    "x": 1.09,
+    "y_depth": 2.14,
+    "z_height": 1.05
+   },
+   "files": {
+    "GLB": "Models/GLB/PropsWard/hospital_bed.glb",
+    "FBX": "Models/FBX/PropsWard/hospital_bed.fbx",
+    "OBJ": "Models/OBJ/PropsWard/hospital_bed.obj"
+   },
+   "textures": [
+    "chrome",
+    "mattress",
+    "metal_white",
+    "rubber",
+    "sheet"
+   ]
+  },
+  {
+   "name": "gurney",
+   "category": "Props Ward",
+   "description": "Wheeled gurney / stretcher with a thin mattress, 2.0 x 0.65 m",
+   "triangles": 164,
+   "size_m": {
+    "x": 0.65,
+    "y_depth": 2.0,
+    "z_height": 0.82
+   },
+   "files": {
+    "GLB": "Models/GLB/PropsWard/gurney.glb",
+    "FBX": "Models/FBX/PropsWard/gurney.fbx",
+    "OBJ": "Models/OBJ/PropsWard/gurney.obj"
+   },
+   "textures": [
+    "chrome",
+    "metal_steel",
+    "rubber",
+    "vinyl_seat"
+   ]
+  },
+  {
+   "name": "wheelchair",
+   "category": "Props Ward",
+   "description": "Old wheelchair, 0.65 x 0.95 m",
+   "triangles": 220,
+   "size_m": {
+    "x": 0.69,
+    "y_depth": 0.9,
+    "z_height": 0.99
+   },
+   "files": {
+    "GLB": "Models/GLB/PropsWard/wheelchair.glb",
+    "FBX": "Models/FBX/PropsWard/wheelchair.fbx",
+    "OBJ": "Models/OBJ/PropsWard/wheelchair.obj"
+   },
+   "textures": [
+    "chrome",
+    "metal_steel",
+    "rubber",
+    "vinyl_seat"
+   ]
+  },
+  {
+   "name": "iv_stand",
+   "category": "Props Ward",
+   "description": "IV drip stand with an empty bag, 1.9 m",
+   "triangles": 172,
+   "size_m": {
+    "x": 0.45,
+    "y_depth": 0.47,
+    "z_height": 1.85
+   },
+   "files": {
+    "GLB": "Models/GLB/PropsWard/iv_stand.glb",
+    "FBX": "Models/FBX/PropsWard/iv_stand.fbx",
+    "OBJ": "Models/OBJ/PropsWard/iv_stand.obj"
+   },
+   "textures": [
+    "chrome",
+    "rubber",
+    "sheet"
+   ]
+  },
+  {
+   "name": "decal_blood_smear",
+   "category": "Decals",
+   "description": "Blood smear, 1 x 1 m alpha-cutout quad facing -Y (put it 1 cm in front of a wall, or rotate onto a floor)",
+   "triangles": 2,
+   "size_m": {
+    "x": 1.0,
+    "y_depth": 0.0,
+    "z_height": 1.0
+   },
+   "files": {
+    "GLB": "Models/GLB/Decals/decal_blood_smear.glb",
+    "FBX": "Models/FBX/Decals/decal_blood_smear.fbx",
+    "OBJ": "Models/OBJ/Decals/decal_blood_smear.obj"
+   },
+   "textures": [
+    "decal_blood_smear"
+   ]
+  },
+  {
+   "name": "sign_exit",
+   "category": "Signs",
+   "description": "Green EXIT sign (emissive), 0.8 x 0.4 m wall plate, back at y=0",
+   "triangles": 12,
+   "size_m": {
+    "x": 0.8,
+    "y_depth": 0.02,
+    "z_height": 0.4
+   },
+   "files": {
+    "GLB": "Models/GLB/Signs/sign_exit.glb",
+    "FBX": "Models/FBX/Signs/sign_exit.fbx",
+    "OBJ": "Models/OBJ/Signs/sign_exit.obj"
+   },
+   "textures": [
+    "metal_white",
+    "sign_exit"
+   ]
+  }
+ ]
+}

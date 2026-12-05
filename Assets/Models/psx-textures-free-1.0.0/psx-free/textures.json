@@ -1,0 +1,84 @@
+{
+ "textures": [
+  {
+   "name": "brick_red_dirty",
+   "category": "brick",
+   "files": {
+    "128": "textures/128/brick_red_dirty.png",
+    "64": "textures/64/brick_red_dirty.png"
+   }
+  },
+  {
+   "name": "concrete_stained",
+   "category": "concrete",
+   "files": {
+    "128": "textures/128/concrete_stained.png",
+    "64": "textures/64/concrete_stained.png"
+   }
+  },
+  {
+   "name": "tile_white_dirty",
+   "category": "tile",
+   "files": {
+    "128": "textures/128/tile_white_dirty.png",
+    "64": "textures/64/tile_white_dirty.png"
+   }
+  },
+  {
+   "name": "checker_floor_dirty",
+   "category": "tile",
+   "files": {
+    "128": "textures/128/checker_floor_dirty.png",
+    "64": "textures/64/checker_floor_dirty.png"
+   }
+  },
+  {
+   "name": "wood_planks_dark",
+   "category": "wood",
+   "files": {
+    "128": "textures/128/wood_planks_dark.png",
+    "64": "textures/64/wood_planks_dark.png"
+   }
+  },
+  {
+   "name": "metal_rusted",
+   "category": "metal",
+   "files": {
+    "128": "textures/128/metal_rusted.png",
+    "64": "textures/64/metal_rusted.png"
+   }
+  },
+  {
+   "name": "grass",
+   "category": "ground",
+   "files": {
+    "128": "textures/128/grass.png",
+    "64": "textures/64/grass.png"
+   }
+  },
+  {
+   "name": "dirt",
+   "category": "ground",
+   "files": {
+    "128": "textures/128/dirt.png",
+    "64": "textures/64/dirt.png"
+   }
+  },
+  {
+   "name": "gravel",
+   "category": "ground",
+   "files": {
+    "128": "textures/128/gravel.png",
+    "64": "textures/64/gravel.png"
+   }
+  },
+  {
+   "name": "asphalt_cracked",
+   "category": "urban",
+   "files": {
+    "128": "textures/128/asphalt_cracked.png",
+    "64": "textures/64/asphalt_cracked.png"
+   }
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="PackedScene" path="res://Models/GLB/Ceilings/ceiling_light.glb" id="1"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Walls/corner_dado.glb" id="2"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Decals/decal_blood_smear.glb" id="3"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Doors/door_ward.glb" id="4"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Floors/floor_lino.glb" id="5"]
+[ext_resource type="PackedScene" path="res://Models/GLB/PropsWard/gurney.glb" id="6"]
+[ext_resource type="PackedScene" path="res://Models/GLB/PropsWard/hospital_bed.glb" id="7"]
+[ext_resource type="PackedScene" path="res://Models/GLB/PropsWard/iv_stand.glb" id="8"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Signs/sign_exit.glb" id="9"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Walls/wall_dado.glb" id="10"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Walls/wall_dado_door.glb" id="11"]
+[ext_resource type="PackedScene" path="res://Models/GLB/Walls/wall_dado_window.glb" id="12"]
+[ext_resource type="PackedScene" path="res://Models/GLB/PropsWard/wheelchair.glb" id="13"]
+[ext_resource type="Script" path="res://Godot/psx_apply.gd" id="14"]
+[ext_resource type="Script" path="res://Godot/free_cam.gd" id="15"]
+[ext_resource type="Script" path="res://Godot/flicker.gd" id="16"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.015, 0.018, 0.02, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.35, 0.4, 0.42, 1)
+ambient_light_energy = 0.35
+tonemap_mode = 0
+fog_enabled = true
+fog_light_color = Color(0.015, 0.018, 0.02, 1)
+fog_density = 0.06
+
+[node name="hospital_sample_demo" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="PSXApply" type="Node" parent="."]
+script = ExtResource("14")
+target_path = NodePath("../Kit")
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1.0000, 0, 0.0000, 0, 1, 0, -0.0000, 0, 1.0000, 3.0, 1.65, -0.5)
+fov = 70.0
+near = 0.05
+script = ExtResource("15")
+
+[node name="Lights" type="Node3D" parent="."]
+
+[node name="Lamp" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.85, -1)
+light_color = Color(0.85, 0.95, 1.0, 1)
+light_energy = 1.4
+omni_range = 7
+shadow_enabled = true
+script = ExtResource("16")
+flicker = true
+
+[node name="Exit" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 2.4, -3.6)
+light_color = Color(0.3, 1.0, 0.45, 1)
+light_energy = 0.6
+omni_range = 3
+shadow_enabled = false
+script = ExtResource("16")
+flicker = false
+
+[node name="Kit" type="Node3D" parent="."]
+
+[node name="floor_lino_1" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, 0)
+
+[node name="ceiling_light_1" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, 0)
+
+[node name="floor_lino_2" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, -2)
+
+[node name="ceiling_light_2" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, -2)
+
+[node name="floor_lino_3" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 2, 0, 0)
+
+[node name="ceiling_light_3" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 2, 0, 0)
+
+[node name="floor_lino_4" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 2, 0, -2)
+
+[node name="ceiling_light_4" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 2, 0, -2)
+
+[node name="floor_lino_5" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4, 0, 0)
+
+[node name="ceiling_light_5" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4, 0, 0)
+
+[node name="floor_lino_6" parent="Kit" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4, 0, -2)
+
+[node name="ceiling_light_6" parent="Kit" instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4, 0, -2)
+
+[node name="wall_dado_1" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, -4)
+
+[node name="wall_dado_door_1" parent="Kit" instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 2, 0, -4)
+
+[node name="wall_dado_window_1" parent="Kit" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4, 0, -4)
+
+[node name="wall_dado_2" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(-1, 0, 1.2246e-16, 0, 1, 0, -1.2246e-16, 0, -1, 2, 0, 0)
+
+[node name="wall_dado_3" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(-1, 0, 1.2246e-16, 0, 1, 0, -1.2246e-16, 0, -1, 4, 0, 0)
+
+[node name="wall_dado_window_2" parent="Kit" instance=ExtResource("12")]
+transform = Transform3D(-1, 0, 1.2246e-16, 0, 1, 0, -1.2246e-16, 0, -1, 6, 0, 0)
+
+[node name="wall_dado_4" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(6.1232e-17, 0, 1, 0, 1, 0, -1, 0, 6.1232e-17, 0, 0, 0)
+
+[node name="wall_dado_5" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(6.1232e-17, 0, 1, 0, 1, 0, -1, 0, 6.1232e-17, 0, 0, -2)
+
+[node name="wall_dado_6" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(6.1232e-17, 0, 1, 0, 1, 0, -1, 0, 6.1232e-17, 6, 0, 0)
+
+[node name="wall_dado_7" parent="Kit" instance=ExtResource("10")]
+transform = Transform3D(6.1232e-17, 0, 1, 0, 1, 0, -1, 0, 6.1232e-17, 6, 0, -2)
+
+[node name="corner_dado_1" parent="Kit" instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, 0)
+
+[node name="corner_dado_2" parent="Kit" instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 6, 0, 0)
+
+[node name="corner_dado_3" parent="Kit" instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0, 0, -4)
+
+[node name="corner_dado_4" parent="Kit" instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 6, 0, -4)
+
+[node name="door_ward_1" parent="Kit" instance=ExtResource("4")]
+transform = Transform3D(0.34202, 0, 0.93969, 0, 1, 0, -0.93969, 0, 0.34202, 2.5, 0, -4)
+
+[node name="sign_exit_1" parent="Kit" instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 3.1, 2.3, -3.9)
+
+[node name="decal_blood_smear_1" parent="Kit" instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4.4, 0.4, -3.88)
+
+[node name="hospital_bed_1" parent="Kit" instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 0.4, 0, -2.2)
+
+[node name="iv_stand_1" parent="Kit" instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 1.7, 0, -3.4)
+
+[node name="gurney_1" parent="Kit" instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -0, 0, 1, 4.5, 0, -0.4)
+
+[node name="wheelchair_1" parent="Kit" instance=ExtResource("13")]
+transform = Transform3D(-0.93969, 0, -0.34202, 0, 1, 0, 0.34202, 0, -0.93969, 3, 0, -1)
