@@ -1,0 +1,4 @@
+Textures in this folder are from ambientCG (https://ambientcg.com), licensed CC0 1.0 Universal.
+Downscaled for PSX style. Source assets: PaintedPlaster012, Plaster007, Concrete032, Tiles133D,
+Tiles141, Concrete036, Tiles142, Leaking012A, Leaking016A, Leaking018A, Paper003, Cardboard003,
+Fabric028, Fabric030, Rust009.
