@@ -12,7 +12,7 @@ public class PlayerMovement : MonoBehaviour
     {
          controller = GetComponent<CharacterController>();
         GameObject fenerObjesi = GameObject.Find("light");
-        fenerIsigi = fenerObjesi.GetComponent<Light>();
+        fenerIsigi = fenerObjesi.GetComponent<Light>(); 
     }
 
     void Update()
